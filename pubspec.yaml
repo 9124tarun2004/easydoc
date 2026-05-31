@@ -1,0 +1,86 @@
+name: easydoc
+description: EasyDoc — Automated AI Report and Document Generator powered by OpenRouter AI.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # ── UI & Fonts ──────────────────────────────────────────────────────────────
+  google_fonts: ^6.2.1
+  smooth_page_indicator: ^1.2.0+3
+  cupertino_icons: ^1.0.8
+
+  # ── Firebase ─────────────────────────────────────────────────────────────────
+  firebase_core: ^3.8.1
+  firebase_auth: ^5.3.4
+  cloud_firestore: ^5.5.1
+  google_sign_in: ^6.2.2
+
+  # ── State Management ─────────────────────────────────────────────────────────
+  provider: ^6.1.2
+
+  # ── AI ───────────────────────────────────────────────────────────────────────
+  # OpenRouter API — replaces Gemini. Uses dart:convert + http for REST calls.
+  http: ^1.2.2
+
+  # ── PDF ──────────────────────────────────────────────────────────────────────
+  pdf: ^3.11.1
+  printing: ^5.13.2
+
+  # ── Local Storage ────────────────────────────────────────────────────────────
+  shared_preferences: ^2.3.3
+
+  # ── Voice Input ──────────────────────────────────────────────────────────────
+  speech_to_text: ^7.0.0
+
+  # ── Utilities ────────────────────────────────────────────────────────────────
+  intl: ^0.20.2
+  connectivity_plus: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+  # ── Branding & Icons ─────────────────────────────────────────────────────────
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.3
+
+# ── Launcher Icon Configuration ───────────────────────────────────────────────
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/easydoc_logo.png"
+  min_sdk_android: 23
+  # Adaptive icon (Android 8.0+)
+  adaptive_icon_background: "#0A0A1A"
+  adaptive_icon_foreground: "assets/images/easydoc_logo.png"
+
+# ── Native Splash Screen Configuration ───────────────────────────────────────
+flutter_native_splash:
+  color: "#0A0A1A"
+  color_dark: "#0A0A1A"
+  image: assets/images/easydoc_logo.png
+  image_dark: assets/images/easydoc_logo.png
+  android: true
+  ios: true
+  web: false
+  android_12:
+    image: assets/images/easydoc_logo.png
+    icon_background_color: "#0A0A1A"
+    image_dark: assets/images/easydoc_logo.png
+    icon_background_color_dark: "#0A0A1A"
+  fullscreen: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/lottie/
+    - assets/images/

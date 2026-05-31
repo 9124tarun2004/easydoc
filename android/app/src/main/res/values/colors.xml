@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- EasyDoc brand colors -->
+    <color name="splash_background">#0A0A1A</color>
+    <color name="primary_color">#6C63FF</color>
+    <color name="ic_launcher_background">#0A0A1A</color>
+</resources>

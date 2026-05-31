@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "140409006362",
+    "project_id": "easydoc-3938d",
+    "storage_bucket": "easydoc-3938d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140409006362:android:f5a75578107e29965364a3",
+        "android_client_info": {
+          "package_name": "com.easydoc.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "140409006362-0nkj7pr8351v59ebm0s439in6r4e4k09.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.easydoc.app",
+            "certificate_hash": "5c8d4475e7e110dde9c956f32a633d27f52bad26"
+          }
+        },
+        {
+          "client_id": "140409006362-e0vfs10o3npnn3is5ik61q6trod23ds4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDA1sNOoX6LTW-XyPmvKjwJU6DxvCSderU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "140409006362-e0vfs10o3npnn3is5ik61q6trod23ds4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
